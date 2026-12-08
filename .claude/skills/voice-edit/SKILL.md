@@ -1,4 +1,3 @@
-[SKILL.md](https://github.com/user-attachments/files/36060314/SKILL.md)
 ---
 name: voice-edit
 description: Edit a local voice recording or extract dialogue from a video. Use for podcast and voiceover cleanup, removing long pauses, cutting timed retakes, normalizing loudness, denoising, or exporting WAV and MP3.

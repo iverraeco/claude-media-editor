@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+/media/
+/exports/
+/.claude/settings.local.json

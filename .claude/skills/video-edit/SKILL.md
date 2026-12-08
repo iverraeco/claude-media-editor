@@ -1,4 +1,3 @@
-[SKILL.md](https://github.com/user-attachments/files/36060294/SKILL.md)
 ---
 name: video-edit
 description: Edit a local video with FFmpeg. Use for trimming, joining ranges, removing dead air, cropping to social formats, cleaning dialogue, or embedding finished SRT captions.
